@@ -1,0 +1,16 @@
+{
+  "name": "product-inventory-analysis",
+  "version": "1.0.0",
+  "description": "A simple TypeScript project created to practice advanced TypeScript concepts and array methods.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
